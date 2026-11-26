@@ -1,0 +1,14 @@
+C:\Users\samira.kkjkoli\source\repos\ArenaBatalha\ArenaBatalha\bin\Debug\net10.0\ArenaBatalha.exe
+C:\Users\samira.kkjkoli\source\repos\ArenaBatalha\ArenaBatalha\bin\Debug\net10.0\ArenaBatalha.deps.json
+C:\Users\samira.kkjkoli\source\repos\ArenaBatalha\ArenaBatalha\bin\Debug\net10.0\ArenaBatalha.runtimeconfig.json
+C:\Users\samira.kkjkoli\source\repos\ArenaBatalha\ArenaBatalha\bin\Debug\net10.0\ArenaBatalha.dll
+C:\Users\samira.kkjkoli\source\repos\ArenaBatalha\ArenaBatalha\bin\Debug\net10.0\ArenaBatalha.pdb
+C:\Users\samira.kkjkoli\source\repos\ArenaBatalha\ArenaBatalha\obj\Debug\net10.0\ArenaBatalha.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\samira.kkjkoli\source\repos\ArenaBatalha\ArenaBatalha\obj\Debug\net10.0\ArenaBatalha.AssemblyInfoInputs.cache
+C:\Users\samira.kkjkoli\source\repos\ArenaBatalha\ArenaBatalha\obj\Debug\net10.0\ArenaBatalha.AssemblyInfo.cs
+C:\Users\samira.kkjkoli\source\repos\ArenaBatalha\ArenaBatalha\obj\Debug\net10.0\ArenaBatalha.csproj.CoreCompileInputs.cache
+C:\Users\samira.kkjkoli\source\repos\ArenaBatalha\ArenaBatalha\obj\Debug\net10.0\ArenaBatalha.dll
+C:\Users\samira.kkjkoli\source\repos\ArenaBatalha\ArenaBatalha\obj\Debug\net10.0\refint\ArenaBatalha.dll
+C:\Users\samira.kkjkoli\source\repos\ArenaBatalha\ArenaBatalha\obj\Debug\net10.0\ArenaBatalha.pdb
+C:\Users\samira.kkjkoli\source\repos\ArenaBatalha\ArenaBatalha\obj\Debug\net10.0\ArenaBatalha.genruntimeconfig.cache
+C:\Users\samira.kkjkoli\source\repos\ArenaBatalha\ArenaBatalha\obj\Debug\net10.0\ref\ArenaBatalha.dll
